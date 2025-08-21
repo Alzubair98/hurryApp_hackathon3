@@ -1,0 +1,9 @@
+{
+  "name": "challenge",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch solution.js",
+    "start": "node solution.js",
+    "inspect": "node --inspect-brk solution.js"
+  }
+}
